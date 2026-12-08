@@ -108,7 +108,6 @@
   <project path="packages/apps/ThemeStore" name="crdroidandroid/android_packages_apps_ThemeStore" remote="crdroid" />
   <project path="packages/resources/apps" name="crdroidandroid/android_packages_resources_apps" remote="crdroid" revision="16.0" />
   <project path="packages/services/OmniJaws" name="crdroidandroid/android_packages_services_OmniJaws" remote="crdroid" />
-  <project path="packages/services/QuickLook" name="crdroidandroid/android_packages_services_QuickLook" remote="crdroid" />
   <project path="vendor/addons" name="crdroidandroid/android_vendor_addons" remote="crdroid" />
   <project path="vendor/crDroidOTA" name="crdroidandroid/android_vendor_crDroidOTA" remote="crdroid" />
   <project path="vendor/themes" name="crdroidandroid/android_vendor_themes" remote="crdroid" />
